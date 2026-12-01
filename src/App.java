@@ -6,7 +6,6 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 public class App {
@@ -36,7 +35,7 @@ public class App {
             }
             return list;
         } catch (IOException e) {
-            return Collections.emptyList();
+            throw new FileNotFoundException();
         }
     }
 }
