@@ -11,7 +11,7 @@ import java.util.List;
 public class App {
 
     private static final int year = 2026;
-    private static final int day = 1;
+    private static final int day = 2;
     private static final String fileName = "input.txt";
     private static final String datasetPath = "src/datasets/%s/Day%s/%s".formatted(year, day, fileName);
 
@@ -20,8 +20,8 @@ public class App {
         System.out.printf("Dataset di dimensione %s caricato%n", dataset.size());
 
         Solution solution = SolutionFactory.getSolution(year, day);
-        int result1 = (int) solution.part1(dataset);
-        int result2 = (int) solution.part2(dataset);
+        Object result1 = solution.part1(dataset);
+        Object result2 = solution.part2(dataset);
         System.out.printf("La soluzione Part 1 Day%s è: %s\n", day, result1);
         System.out.printf("La soluzione Part 2 Day%s è: %s", day, result2);
     }
